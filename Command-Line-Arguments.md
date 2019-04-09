@@ -11,3 +11,9 @@ Command line options for Clumsy.exe:
 * `--TYPE-inbound [on/off]` = Given `TYPE` is one of `drop`, `duplicate`, `lag`, `ood`, `tamper`, or `throttle`, this sets the inbound to on. Example: `--drop-inbound on`
 * `--TYPE-outbound [on/off]` = Given `TYPE` is one of `drop`, `duplicate`, `lag`, `ood`, `tamper`, or `throttle`, this sets the outbound to on. Example: `--drop-outbound on`
 * `--TYPE-chance [0.0-100.0]` = Given `TYPE` is one of `drop`, `duplicate`, `lag`, `ood`, `tamper`, or `throttle`, this sets the chance of the operation. Example: `--drop-chance 50.0`
+
+Example:
+
+```
+clumsy.exe --filter "tcp and (tcp.DstPort == 443 or tcp.SrcPort == 443)" --drop on --drop-inbound on --drop-outbound on --drop-chance 100.0
+```
