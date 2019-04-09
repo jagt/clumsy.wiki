@@ -5,7 +5,7 @@ Command line options for Clumsy.exe:
 * `--drop [on/off]` = Whether or not drop is enabled. Default is off. Example: `--drop on`
 * `--duplicate [on/off]` = Whether or not duplicate is enabled. Default is off. Example: `--duplicate on`
 * `--lag [on/off]` = Whether or not lag is enabled. Default is off. Example: `--lag on`
-* `--ood [on/off]` = Whether or not ood is enabled. Default is off. Example: `--ood on`
+* `--ood [on/off]` = Whether or not "out of order" is enabled. Default is off. Example: `--ood on`
 * `--tamper [on/off]` = Whether or not tamper is enabled. Default is off. Example: `--tamper on`
 * `--throttle [on/off]` = Whether or not throttle is enabled. Default is off. Example: `--throttle on`
 * `--TYPE-inbound [on/off]` = Given `TYPE` is one of `drop`, `duplicate`, `lag`, `ood`, `tamper`, or `throttle`, this sets the inbound to on. Example: `--drop-inbound on`
