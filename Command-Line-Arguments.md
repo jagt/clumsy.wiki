@@ -10,7 +10,8 @@ Command line options for Clumsy.exe:
 * `--throttle [on/off]` = Whether or not throttle is enabled. Default is off. Example: `--throttle on`
 * `--TYPE-inbound [on/off]` = Given `TYPE` is one of `drop`, `duplicate`, `lag`, `ood`, `tamper`, or `throttle`, this sets the inbound to on. Example: `--drop-inbound on`
 * `--TYPE-outbound [on/off]` = Given `TYPE` is one of `drop`, `duplicate`, `lag`, `ood`, `tamper`, or `throttle`, this sets the outbound to on. Example: `--drop-outbound on`
-* `--TYPE-chance [0.0-100.0]` = Given `TYPE` is one of `drop`, `duplicate`, `lag`, `ood`, `tamper`, or `throttle`, this sets the chance of the operation. Example: `--drop-chance 50.0`
+* `--TYPE-chance [0.0-100.0]` = Given `TYPE` is one of `drop`, `duplicate`,  `ood`, `tamper`, or `throttle`, this sets the chance of the operation. Example: `--drop-chance 50.0`
+* --lag-time [0-3000] = Milliseconds to delay the request for LAG type
 
 Example:
 
