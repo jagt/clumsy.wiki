@@ -1,1 +1,1 @@
-add a config
+add a config very funny
