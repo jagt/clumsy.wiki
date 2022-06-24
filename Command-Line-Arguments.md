@@ -9,6 +9,8 @@ Command line options for Clumsy.exe:
 * `--ood [on/off]` = Whether or not "out of order" is enabled. Default is off. Example: `--ood on`
 * `--tamper [on/off]` = Whether or not tamper is enabled. Default is off. Example: `--tamper on`
 * `--throttle [on/off]` = Whether or not throttle is enabled. Default is off. Example: `--throttle on`
+* `--bandwidth [on/off]` = Whether or not bandwidth limit is enabled. Default is off. Example: `--bandwidth on`
+* `--bandwidth-bandwidth [0-99999]` = Bandwidth in Kilobytes per second. Example: `--bandwidth-bandwidth 10`
 * `--TYPE-inbound [on/off]` = Given `TYPE` is one of `drop`, `duplicate`, `lag`, `ood`, `tamper`, or `throttle`, this sets the inbound to on. Example: `--drop-inbound on`
 * `--TYPE-outbound [on/off]` = Given `TYPE` is one of `drop`, `duplicate`, `lag`, `ood`, `tamper`, or `throttle`, this sets the outbound to on. Example: `--drop-outbound on`
 * `--TYPE-chance [0.0-100.0]` = Given `TYPE` is one of `drop`, `duplicate`,  `ood`, `tamper`, or `throttle`, this sets the chance of the operation. Example: `--drop-chance 50.0`
